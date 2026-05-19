@@ -24,6 +24,4 @@ This app allows users to increase, decrease, and reset the counter value.
 ---
 
 ## 📸 Screenshots
-## 📸 Screenshots
-
 ![Counter App Screenshot](counter.png)
